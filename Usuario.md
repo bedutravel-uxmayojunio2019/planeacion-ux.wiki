@@ -1,4 +1,4 @@
-
+- Tipo
 - Nombre Completo
 - Nombre de usuario
 - Correo
