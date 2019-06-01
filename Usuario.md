@@ -8,8 +8,3 @@
 
 
 - Itinearios
-    - Nombre
-    - Fecha de inicio
-    - Fecha de final
-    - Actividades
-    - Usuarios
