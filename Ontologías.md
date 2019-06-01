@@ -1,3 +1,4 @@
 - [Usuario](Usuario)
 - [Itinerario](Itinerario)
 - [Actividad](Actividad)
+- [Lugar](Lugar)
