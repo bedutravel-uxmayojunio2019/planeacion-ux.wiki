@@ -5,3 +5,11 @@
 - Teléfono
 
 - Lista de Notificados
+
+
+- Itinearios
+    - Nombre
+    - Fecha de inicio
+    - Fecha de final
+    - Actividades
+    - Usuarios
