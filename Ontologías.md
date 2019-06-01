@@ -2,3 +2,4 @@
 - [Itinerario](Itinerario)
 - [Actividad](Actividad)
 - [Lugar](Lugar)
+- [Destino](Destino)
